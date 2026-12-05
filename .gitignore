@@ -1,0 +1,30 @@
+# 虚拟环境
+venv/
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# pytest 缓存与临时产物
+.pytest_cache/
+.cache/
+
+# 测试报告（由 pytest --html 生成，不入库）
+report.html
+reports/
+
+# 截图与录制
+*.png
+*.webm
+test-results/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地环境变量
+.env
